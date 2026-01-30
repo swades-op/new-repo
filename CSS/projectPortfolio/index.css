@@ -1,0 +1,95 @@
+*{
+    padding:0px;
+  margin: 0px;
+  box-sizing: borderbox;
+}
+body{
+  display: flex;
+}
+.container{
+  /* background-color: rgba(18, 158, 20, 0.473); */
+ height: 100vh;
+  width: 75vw;
+  position: relative;
+}
+.navigation nav{
+  display: flex;
+  font-weight: 1000;
+  justify-content:end;
+  padding-top: 15px;
+  gap: 10px;
+  padding-right: 33%;
+}
+  
+.navigation a{
+  text-decoration: none;
+  display: inline-block;
+    color: #fff4da;
+  transition: transform 0.3s ease;
+}
+.navigation a:hover {
+  transform: scale(1.2); 
+  color: #f4a208;  
+}
+
+.icon-box {
+  width: 200px;
+  height: 60px;
+  display: flex;
+  /* justify-content: center; */
+  /* align-items: center; */
+  background: #fff4da;
+  border-radius: 10px;
+  gap: 15px;
+  padding-top: 8px;
+}
+
+.icon-box #id1 {
+  font-size: 30px;
+}
+.icon-box #id2 {
+  font-size: 30px;
+  gap: 20px;
+}
+.icon-box #id3 {
+  font-size: 30px;
+}
+.para{
+  position: absolute;
+  margin-left: 15%;
+  margin-top:7%;
+  height: 300px;
+  width: 570px;
+  white-space:wrap;
+  /* border:10px solid #0e0e0e */
+  transition: transform o.3s ease;
+}
+.para p{
+text-align: center;
+padding-top: 5px;
+font-size: 200px;
+font-weight: 800;
+color: #fff4da;
+}
+.para:hover{
+  transform: scale(1.2);
+}
+.briyani {
+text-align: center;
+margin-top:30%;
+font-size: 80px;
+font-weight: 800;
+color: #fff4da;
+}
+.container {
+  width: 100vw;
+  height: 100vh;
+  opacity: 0.9; 
+  background-image: url("https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg");
+  background-size: cover;
+  background-position: center;
+}
+img{
+  background: rgba(0,0,0,0.4);
+}
+

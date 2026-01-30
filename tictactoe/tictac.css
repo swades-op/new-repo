@@ -1,0 +1,73 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1e1e1e;
+    border: 2px solid  #2e2e2e;
+    color: #E1E1E1;
+}
+/* maindiv */
+.maindiv{
+    background-color: rgb(98, 185, 156);
+    border: 2px solid #E1E1E1;
+    height: 650px;
+    width: 600px;
+    display: grid;
+    grid-template-rows: 50px 1fr;
+    border-radius: 15px;
+}
+/* namediv */
+.name{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.name h2{
+    font-size: xx-large;
+    font-family: serif;
+    font-weight: 900;
+}
+/* cell */
+.cell {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  grid-template-rows: repeat(3, 150px);
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.box{
+    border: 2px solid #E1E1E1;
+    height: 150px;
+    width: 150px;
+    border-radius: 15px;
+}
+.box:hover{
+    background-color: rgb(118, 107, 94);
+}
+/* box class */
+.box{
+    font-size: 150px;
+    padding-left: 15px;
+    padding-top: 0px;
+}
+/* refresh */
+#refresh{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+}
+p{
+    font-size: 30px;
+}
+h2{
+    display: inline-block;
+}

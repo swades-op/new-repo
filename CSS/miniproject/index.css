@@ -1,0 +1,25 @@
+#first{
+    height: 300px;
+    width:500px;
+    background-color: rgba(198, 26, 26, 0.932);
+    box-sizing: border-box;
+    position: relative;
+}
+#second{
+height: 120px;
+width: 500px;
+background-color: rgb(3, 3, 88);
+position: absolute;
+top: 90px;
+bottom: 90px;
+}
+#third{
+    height: 100px;
+    width: 100px;
+    background-color: white;
+    position: absolute;
+    left: 200px;
+    top: 10px;
+    bottom: 20px;
+    border-radius: 50%;
+}

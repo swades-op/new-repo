@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h1>University Registation Form</h1>
+   <p>please fill out the beloe form for registation</p>
+<hr/>
+<form>
+<h2>Personal Details</h2>
+   <label for="name"> First name:</label>
+   <input type="text" name="username"id="name"placeholder="e.g.Arjun" required> 
+   <br><br>
+   <label for="Name"> last name:</label>
+   <input type="text" name="userlastname"id="Name"placeholder="e.g.Arjun"> 
+   <br><br>
+   <label for="dob">date of birth:</label>
+   <input type="date" name="dob" id="dob" >
+   <br><br>
+   <p>Gender:</p>
+   <label for="gender">Male:</label>
+   <input type="radio" id="gender" name="gender" value="Male">
+   <br><br>
+   <label for="Gender">Female:</label>
+   <input type="radio" id="Gender" name="gender" value="Female" >
+   <br><br>
+<label for="oender">Others:</label>
+   <input type="radio" id="oender" name="gender"value="Others" >
+   <br><br>
+<label for="course">select your course:</label></label>
+<select name="course" id="course">
+    <option value="default" >choose course</option>
+    <option value="CSE">CSE</option>
+    <option value="ECE">ECE</option>
+    <option value="CIVIL">CIVIL</option>
+</select>
+<br><br>
+<label >Upload your photo:</label>
+<br>
+<input type="file" name="File" >
+<br>
+<label for="email">Enter your Email:</label>
+<input type="email" placeholder="abc@gamil.com" id="email">
+<hr>
+<label for="checkcheck">i agree to term and condition:</label>
+<input type="checkbox" id="checkcheck" name="agree" value="true">
+<br><br>
+
+<label>extra Curricular Activities:</label>
+<br>
+<label for="Activities">sports:</label>
+<input type="checkbox" id="Activities" name="sports" value="sports">
+<br>
+<label for="Activities">music:</label>
+<input type="checkbox" id="Activities" name="music" value="music">
+
+<br>
+<label for="Activities">movie:</label>
+<input type="checkbox" id="Activities" name="movie" value="movie">
+<br><br>
+<button type="submit">Submit</button>
+<button type="clear">clear</button>
+
+
+</form>
+</body>
+</html>
